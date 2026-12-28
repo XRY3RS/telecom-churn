@@ -1,0 +1,62 @@
+[
+  {
+    "Call_Failure": 8.0,
+    "Complains": 0.0,
+    "Subscription_Length": 38.0,
+    "Charge_Amount": 0.0,
+    "Seconds_of_Use": 4370.0,
+    "Frequency_of_use": 71.0,
+    "Frequency_of_SMS": 5.0,
+    "Distinct_Called_Numbers": 17.0,
+    "Age_Group": 3.0,
+    "Tariff_Plan": 1.0,
+    "Status": 1.0,
+    "Age": 30.0,
+    "Customer_Value": 197.64
+  },
+  {
+    "Call_Failure": 0.0,
+    "Complains": 0.0,
+    "Subscription_Length": 39.0,
+    "Charge_Amount": 0.0,
+    "Seconds_of_Use": 318.0,
+    "Frequency_of_use": 5.0,
+    "Frequency_of_SMS": 7.0,
+    "Distinct_Called_Numbers": 4.0,
+    "Age_Group": 2.0,
+    "Tariff_Plan": 1.0,
+    "Status": 2.0,
+    "Age": 25.0,
+    "Customer_Value": 46.035
+  },
+  {
+    "Call_Failure": 23.0,
+    "Complains": 1.0,
+    "Subscription_Length": 33.0,
+    "Charge_Amount": 0.0,
+    "Seconds_of_Use": 955.0,
+    "Frequency_of_use": 47.0,
+    "Frequency_of_SMS": 16.0,
+    "Distinct_Called_Numbers": 17.0,
+    "Age_Group": 2.0,
+    "Tariff_Plan": 1.0,
+    "Status": 2.0,
+    "Age": 25.0,
+    "Customer_Value": 117.09
+  },
+  {
+    "Call_Failure": 6.0,
+    "Complains": 1.0,
+    "Subscription_Length": 30.0,
+    "Charge_Amount": 1.0,
+    "Seconds_of_Use": 1495.0,
+    "Frequency_of_use": 44.0,
+    "Frequency_of_SMS": 204.0,
+    "Distinct_Called_Numbers": 16.0,
+    "Age_Group": 2.0,
+    "Tariff_Plan": 2.0,
+    "Status": 1.0,
+    "Age": 25.0,
+    "Customer_Value": 987.255
+  }
+]
