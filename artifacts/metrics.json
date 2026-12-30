@@ -1,0 +1,88 @@
+{
+  "trained_at": "2026-12-30",
+  "dataset": "UCI Iranian Churn Dataset (ID 563), deduplicated",
+  "seed": 42,
+  "rows": 2850,
+  "train_rows": 2280,
+  "holdout_rows": 570,
+  "churn_rate": 0.1561,
+  "best_params": {
+    "clf__colsample_bytree": 0.8,
+    "clf__learning_rate": 0.05,
+    "clf__max_depth": 4,
+    "clf__min_child_weight": 1,
+    "clf__n_estimators": 500,
+    "clf__subsample": 0.8
+  },
+  "default_threshold": {
+    "threshold": 0.5,
+    "accuracy": 0.9614,
+    "precision": 0.8454,
+    "recall": 0.9213,
+    "f1": 0.8817,
+    "roc_auc": 0.9874,
+    "pr_auc": 0.9456,
+    "confusion_matrix": [
+      [
+        466,
+        15
+      ],
+      [
+        7,
+        82
+      ]
+    ]
+  },
+  "tuned_threshold": {
+    "threshold": 0.34,
+    "accuracy": 0.9579,
+    "precision": 0.8218,
+    "recall": 0.9326,
+    "f1": 0.8737,
+    "roc_auc": 0.9874,
+    "pr_auc": 0.9456,
+    "confusion_matrix": [
+      [
+        463,
+        18
+      ],
+      [
+        6,
+        83
+      ]
+    ]
+  },
+  "baselines": [
+    {
+      "model": "majority_class",
+      "accuracy": 0.8439,
+      "roc_auc": 0.5,
+      "f1": 0.0
+    },
+    {
+      "model": "logreg",
+      "accuracy": 0.907,
+      "roc_auc": 0.9313,
+      "f1": 0.6294
+    },
+    {
+      "model": "random_forest",
+      "accuracy": 0.9596,
+      "roc_auc": 0.9868,
+      "f1": 0.8623
+    },
+    {
+      "model": "xgb_plain",
+      "accuracy": 0.9439,
+      "roc_auc": 0.9805,
+      "f1": 0.8095
+    },
+    {
+      "model": "xgb_smote",
+      "accuracy": 0.9333,
+      "roc_auc": 0.9778,
+      "f1": 0.8137
+    }
+  ],
+  "elapsed_sec": 37.3
+}
